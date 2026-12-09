@@ -435,6 +435,7 @@ export class CodeOfConduct extends Component<any, any> {
 		underlying purpose, goals, or the problem that the rule sought
 		to solve, rather than relying strictly on a rule's literal
 		text.
+	    </p>
             <p>
                 User posts are subject to removal and users are subject to 
                 moderator action outside of the enumerated rules or guidelines.
